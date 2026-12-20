@@ -1,0 +1,166 @@
+00:00 +0: loading e:/kashayam/app/test/engine_test.dart
+00:00 +0: e:/kashayam/app/test/engine_test.dart: rotation 15 days, 2 cups: full box and no herb repeats within 4 weeks
+00:00 +1: e:/kashayam/app/test/engine_test.dart: rotation 15 days, 3 cups: full box and no herb repeats within 4 weeks
+00:00 +2: e:/kashayam/app/test/engine_test.dart: rotation 30 days, 2 cups: full box and no herb repeats within 4 weeks
+00:00 +3: e:/kashayam/app/test/engine_test.dart: rotation 30 days, 3 cups: full box and no herb repeats within 4 weeks
+00:00 +4: e:/kashayam/app/test/engine_test.dart: rotation 60 days, 2 cups: full box and no herb repeats within 4 weeks
+00:00 +5: e:/kashayam/app/test/engine_test.dart: rotation 60 days, 3 cups: full box and no herb repeats within 4 weeks
+00:00 +6: e:/kashayam/app/test/engine_test.dart: rotation 90 days, 2 cups: full box and no herb repeats within 4 weeks
+00:00 +7: e:/kashayam/app/test/engine_test.dart: rotation 90 days, 3 cups: full box and no herb repeats within 4 weeks
+00:00 +8: e:/kashayam/app/test/engine_test.dart: rotation blends change from one week to the next
+00:00 +9: e:/kashayam/app/test/engine_test.dart: rotation healthy routine is randomised by seed
+00:00 +10: e:/kashayam/app/test/engine_test.dart: rotation too few blends is flagged, never silently repeated
+00:00 +11: e:/kashayam/app/test/engine_test.dart: repeat limit plan limits are 1, 2, 4 and 6
+00:00 +12: e:/kashayam/app/test/engine_test.dart: repeat limit recommended boxes keep the limit for every plan, with and without health concerns
+00:00 +13: e:/kashayam/app/test/screens_test.dart: (setUpAll)
+00:00 +13: e:/kashayam/app/test/engine_test.dart: repeat limit own box refuses back-to-back and over-limit choices, and fill keeps the limit
+00:00 +14: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +15: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +16: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +17: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +18: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +19: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +20: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +21: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +22: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +23: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +24: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +25: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +26: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +27: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +28: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +29: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +30: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +31: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +32: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +33: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +34: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +35: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +36: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +37: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +38: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +39: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +40: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +41: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +42: e:/kashayam/app/test/screens_test.dart: 01_intro
+00:00 +43: e:/kashayam/app/test/screens_test.dart: 01_intro small phone, large text
+00:00 +44: e:/kashayam/app/test/screens_test.dart: 02_login
+00:01 +45: e:/kashayam/app/test/screens_test.dart: 02_login small phone, large text
+00:01 +46: e:/kashayam/app/test/screens_test.dart: 03_otp
+00:01 +47: e:/kashayam/app/test/screens_test.dart: 03_otp small phone, large text
+00:01 +48: e:/kashayam/app/test/screens_test.dart: 04_profile_setup
+00:01 +49: e:/kashayam/app/test/screens_test.dart: 04_profile_setup small phone, large text
+00:01 +50: e:/kashayam/app/test/screens_test.dart: 05_focus
+00:01 +51: e:/kashayam/app/test/screens_test.dart: 05_focus small phone, large text
+00:01 +52: e:/kashayam/app/test/screens_test.dart: 06_cups
+00:01 +53: e:/kashayam/app/test/screens_test.dart: 06_cups small phone, large text
+00:01 +54: e:/kashayam/app/test/screens_test.dart: 07_reminders_allow
+00:01 +55: e:/kashayam/app/test/screens_test.dart: 07_reminders_allow small phone, large text
+00:01 +56: e:/kashayam/app/test/screens_test.dart: 08_home
+00:02 +57: e:/kashayam/app/test/screens_test.dart: 08_home small phone, large text
+00:02 +58: e:/kashayam/app/test/screens_test.dart: 09_home_new_user
+00:02 +59: e:/kashayam/app/test/screens_test.dart: 09_home_new_user small phone, large text
+00:02 +60: e:/kashayam/app/test/screens_test.dart: 10_plans
+00:03 +61: e:/kashayam/app/test/screens_test.dart: 10_plans small phone, large text
+00:03 +62: e:/kashayam/app/test/screens_test.dart: 11_box_preview
+00:03 +63: e:/kashayam/app/test/screens_test.dart: 11_box_preview small phone, large text
+00:03 +64: e:/kashayam/app/test/screens_test.dart: 12_address
+00:03 +65: e:/kashayam/app/test/screens_test.dart: 12_address small phone, large text
+00:03 +66: e:/kashayam/app/test/screens_test.dart: 13_address_form
+00:03 +67: e:/kashayam/app/test/screens_test.dart: 13_address_form small phone, large text
+00:03 +68: e:/kashayam/app/test/screens_test.dart: 14_payment
+00:03 +69: e:/kashayam/app/test/screens_test.dart: 14_payment small phone, large text
+00:03 +70: e:/kashayam/app/test/screens_test.dart: 15_confirmation
+00:03 +71: e:/kashayam/app/test/screens_test.dart: 15_confirmation small phone, large text
+00:03 +72: e:/kashayam/app/test/screens_test.dart: 16_tracking
+00:03 +73: e:/kashayam/app/test/screens_test.dart: 16_tracking small phone, large text
+00:03 +74: e:/kashayam/app/test/screens_test.dart: 17_issue
+00:03 +75: e:/kashayam/app/test/screens_test.dart: 17_issue small phone, large text
+00:03 +76: e:/kashayam/app/test/screens_test.dart: 18_orders
+00:03 +77: e:/kashayam/app/test/screens_test.dart: 18_orders small phone, large text
+00:03 +78: e:/kashayam/app/test/screens_test.dart: 19_scan
+00:03 +79: e:/kashayam/app/test/screens_test.dart: 19_scan small phone, large text
+00:03 +80: e:/kashayam/app/test/screens_test.dart: 20_code
+00:03 +81: e:/kashayam/app/test/screens_test.dart: 20_code small phone, large text
+00:03 +82: e:/kashayam/app/test/screens_test.dart: 21_start_date
+00:03 +83: e:/kashayam/app/test/screens_test.dart: 21_start_date small phone, large text
+00:03 +84: e:/kashayam/app/test/screens_test.dart: 22_brew
+00:04 +85: e:/kashayam/app/test/screens_test.dart: 22_brew small phone, large text
+00:04 +86: e:/kashayam/app/test/screens_test.dart: 23_routine
+00:04 +87: e:/kashayam/app/test/screens_test.dart: 23_routine small phone, large text
+00:04 +88: e:/kashayam/app/test/screens_test.dart: 24_week_plan
+00:04 +89: e:/kashayam/app/test/screens_test.dart: 24_week_plan small phone, large text
+00:04 +90: e:/kashayam/app/test/screens_test.dart: 25_insights
+00:04 +91: e:/kashayam/app/test/screens_test.dart: 25_insights small phone, large text
+00:04 +92: e:/kashayam/app/test/screens_test.dart: 26_herbs_ours
+00:04 +93: e:/kashayam/app/test/screens_test.dart: 26_herbs_ours small phone, large text
+00:04 +94: e:/kashayam/app/test/screens_test.dart: 27_herb_detail
+00:04 +95: e:/kashayam/app/test/screens_test.dart: 27_herb_detail small phone, large text
+00:04 +96: e:/kashayam/app/test/screens_test.dart: 28_blend_detail
+00:04 +97: e:/kashayam/app/test/screens_test.dart: 28_blend_detail small phone, large text
+00:04 +98: e:/kashayam/app/test/screens_test.dart: 29_profile
+00:04 +99: e:/kashayam/app/test/screens_test.dart: 29_profile small phone, large text
+00:04 +100: e:/kashayam/app/test/screens_test.dart: 30_reminders
+00:05 +101: e:/kashayam/app/test/screens_test.dart: 30_reminders small phone, large text
+00:05 +102: e:/kashayam/app/test/screens_test.dart: 31_inbox
+00:05 +103: e:/kashayam/app/test/screens_test.dart: 31_inbox small phone, large text
+00:05 +104: e:/kashayam/app/test/screens_test.dart: 32_pause
+00:05 +105: e:/kashayam/app/test/screens_test.dart: 32_pause small phone, large text
+00:05 +106: e:/kashayam/app/test/screens_test.dart: 33_rewards
+00:05 +107: e:/kashayam/app/test/screens_test.dart: 33_rewards small phone, large text
+00:05 +108: e:/kashayam/app/test/screens_test.dart: 35_help
+00:05 +109: e:/kashayam/app/test/screens_test.dart: 35_help small phone, large text
+00:05 +110: e:/kashayam/app/test/screens_test.dart: 36_feedback
+00:05 +111: e:/kashayam/app/test/screens_test.dart: 36_feedback small phone, large text
+00:05 +112: e:/kashayam/app/test/screens_test.dart: 38_settings
+00:05 +113: e:/kashayam/app/test/screens_test.dart: 38_settings small phone, large text
+00:05 +114: e:/kashayam/app/test/screens_test.dart: 39_language
+00:05 +115: e:/kashayam/app/test/screens_test.dart: 39_language small phone, large text
+00:05 +116: e:/kashayam/app/test/screens_test.dart: 40_admin_gate
+00:05 +117: e:/kashayam/app/test/screens_test.dart: 40_admin_gate small phone, large text
+00:05 +118: e:/kashayam/app/test/screens_test.dart: 41_admin_home
+00:05 +119: e:/kashayam/app/test/screens_test.dart: 41_admin_home small phone, large text
+00:05 +120: e:/kashayam/app/test/screens_test.dart: 42_admin_blends
+00:05 +121: e:/kashayam/app/test/screens_test.dart: 42_admin_blends small phone, large text
+00:05 +122: e:/kashayam/app/test/screens_test.dart: 43_admin_blend_edit
+00:05 +123: e:/kashayam/app/test/screens_test.dart: 43_admin_blend_edit small phone, large text
+00:06 +124: e:/kashayam/app/test/screens_test.dart: 44_admin_herbs
+00:06 +125: e:/kashayam/app/test/screens_test.dart: 44_admin_herbs small phone, large text
+00:06 +126: e:/kashayam/app/test/screens_test.dart: 45_admin_herb_edit
+00:06 +127: e:/kashayam/app/test/screens_test.dart: 45_admin_herb_edit small phone, large text
+00:06 +128: e:/kashayam/app/test/screens_test.dart: 46_admin_stock
+00:06 +129: e:/kashayam/app/test/screens_test.dart: 46_admin_stock small phone, large text
+00:06 +130: e:/kashayam/app/test/screens_test.dart: 47_admin_orders
+00:06 +131: e:/kashayam/app/test/screens_test.dart: 47_admin_orders small phone, large text
+00:06 +132: e:/kashayam/app/test/screens_test.dart: 48_admin_plans
+00:06 +133: e:/kashayam/app/test/screens_test.dart: 48_admin_plans small phone, large text
+00:06 +134: e:/kashayam/app/test/screens_test.dart: 49_admin_reports
+00:06 +135: e:/kashayam/app/test/screens_test.dart: 49_admin_reports small phone, large text
+00:06 +136: e:/kashayam/app/test/screens_test.dart: 50_credits
+00:06 +137: e:/kashayam/app/test/screens_test.dart: 50_credits small phone, large text
+00:06 +138: e:/kashayam/app/test/screens_test.dart: 51_splash_art
+00:06 +139: e:/kashayam/app/test/screens_test.dart: 51_splash_art small phone, large text
+00:06 +140: e:/kashayam/app/test/screens_test.dart: intro slide 1
+00:06 +141: e:/kashayam/app/test/screens_test.dart: intro slide 2
+00:06 +142: e:/kashayam/app/test/screens_test.dart: intro slide 3
+00:07 +143: e:/kashayam/app/test/screens_test.dart: intro slide 4
+00:07 +144: e:/kashayam/app/test/screens_test.dart: own box: recommended first, read one, add it, remove it, fill to exactly the plan
+00:08 +145: e:/kashayam/app/test/screens_test.dart: test login opens a running monthly plan; wrong OTP is refused; logout returns to login
+00:09 +146: e:/kashayam/app/test/screens_test.dart: every photo card in a row or grid is the same size, and everyday foods are listed last
+00:09 +147: e:/kashayam/app/test/screens_test.dart: the safety page button stays bright and leads a new user to the tick box
+00:10 +148: e:/kashayam/app/test/screens_test.dart: tapping a calendar date scrolls down to that day
+00:10 +149: e:/kashayam/app/test/screens_test.dart: a Kashayam goes into the week being chosen
+00:10 +150: e:/kashayam/app/test/screens_test.dart: only the new-mix button changes the home box; opening sachets or touching the box does not
+00:11 +151: e:/kashayam/app/test/screens_test.dart: the plans slide shows one sachet count per plan, following the cups switch
+00:11 +152: e:/kashayam/app/test/screens_test.dart: Discover more opens the full searchable herb list
+00:12 +153: e:/kashayam/app/test/screens_test.dart: customer screens carry no unfinished-product wording
+00:15 +154: e:/kashayam/app/test/screens_test.dart: add to my box sheet explains which cups suit a Kashayam
+00:15 +155: e:/kashayam/app/test/screens_test.dart: home and herbs in hi
+00:15 +156: e:/kashayam/app/test/screens_test.dart: home and herbs in ta
+00:15 +157: e:/kashayam/app/test/screens_test.dart: home and herbs in te
+00:16 +158: e:/kashayam/app/test/screens_test.dart: home and herbs in kn
+00:16 +159: e:/kashayam/app/test/screens_test.dart: tapping through the bottom bar and herb search works
+00:17 +160: e:/kashayam/app/test/screens_test.dart: every setup step can be skipped, but a box still needs the safety check
+00:17 +161: e:/kashayam/app/test/screens_test.dart: full demo journey: sign up to first check-in
+00:20 +162: e:/kashayam/app/test/screens_test.dart: (tearDownAll)
+00:20 +162: All tests passed!

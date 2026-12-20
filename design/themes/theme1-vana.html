@@ -1,0 +1,104 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Theme 1 Vana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+.s{--bg:#F5EFE3;--card:#FFFCF6;--fo:#1F3A2C;--fo2:#2D4D3B;--go:#B88F3E;--go2:#EAD7A6;--ink:#1C2520;--mu:#737A6D;--li:#E6DCC7;
+  position:absolute;inset:0;background:var(--bg);font-family:Inter,sans-serif;color:var(--ink);font-size:13px}
+.serif{font-family:'Playfair Display',serif}
+.hero{background:var(--fo);color:#fff;padding:52px 22px 74px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;right:-40px;top:-30px;width:190px;height:190px;border-radius:50%;border:1px solid rgba(234,215,166,.18);box-shadow:0 0 0 22px rgba(234,215,166,.05)}
+.row{display:flex;align-items:center}
+.btw{justify-content:space-between}
+.icb{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2);position:relative}
+.dot{position:absolute;top:9px;right:10px;width:7px;height:7px;border-radius:50%;background:var(--go)}
+.pcard{margin:-56px 18px 0;background:var(--card);border-radius:20px;padding:18px;position:relative;z-index:2;box-shadow:0 14px 30px -14px rgba(31,58,44,.35);border:1px solid var(--li)}
+.kick{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--go);font-weight:600}
+.bar{height:7px;border-radius:7px;background:#EFE6D3;overflow:hidden;margin:14px 0 10px}
+.bar i{display:block;height:100%;width:13%;background:linear-gradient(90deg,var(--go),#D4B064);border-radius:7px}
+.mu{color:var(--mu)}
+.sec{padding:22px 20px 10px}
+.slot{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--li);border-radius:18px;padding:11px 12px;margin:0 18px 10px}
+.thumb{width:48px;height:48px;border-radius:14px;flex:none}
+.chip{font-size:11px;font-weight:600;padding:6px 10px;border-radius:20px;white-space:nowrap}
+.nav{position:absolute;left:16px;right:16px;bottom:30px;height:62px;border-radius:31px;background:var(--fo);display:flex;justify-content:space-around;align-items:center;color:rgba(255,255,255,.55);box-shadow:0 16px 30px -10px rgba(31,58,44,.55);z-index:10}
+.nav .on{background:var(--go);color:var(--fo);border-radius:22px;padding:9px 14px;display:flex;gap:6px;align-items:center;font-weight:600;font-size:12px}
+.top{padding:46px 20px 0}
+.search{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--li);border-radius:14px;height:46px;padding:0 14px;color:var(--mu);margin-top:16px}
+.chips{display:flex;gap:8px;margin-top:14px;overflow:hidden}
+.chips span{padding:8px 14px;border-radius:20px;border:1px solid var(--li);font-weight:500;background:var(--card);white-space:nowrap}
+.chips .a{background:var(--fo);color:#fff;border-color:var(--fo)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px 18px}
+.hc{background:var(--card);border:1px solid var(--li);border-radius:18px;padding:7px 7px 12px}
+.hc .im{height:112px;border-radius:13px;position:relative}
+.tag{position:absolute;left:8px;top:8px;background:rgba(255,252,246,.92);color:var(--fo);font-size:10px;font-weight:600;padding:4px 8px;border-radius:10px}
+.plan{border:1px solid var(--li);background:var(--card);border-radius:18px;padding:14px 16px;margin:0 18px 10px;display:flex;align-items:center;gap:12px}
+.rad{width:20px;height:20px;border-radius:50%;border:1.5px solid #C9BFA9;flex:none}
+.plan.sel{background:var(--fo);color:#fff;border-color:var(--fo);position:relative}
+.plan.sel .rad{border:6px solid var(--go);background:#fff}
+.rib{position:absolute;top:-9px;right:16px;background:var(--go);color:var(--fo);font-size:10px;font-weight:700;padding:4px 10px;border-radius:10px;letter-spacing:.04em}
+.cta{position:absolute;left:0;right:0;bottom:0;padding:14px 18px 34px;background:var(--card);border-top:1px solid var(--li)}
+.btn{height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14.5px}
+.inc{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.inc b{width:30px;height:30px;border-radius:10px;background:#EFE6D3;color:var(--fo);display:grid;place-items:center}
+.dark{background:var(--fo);color:#fff}
+.pill{display:flex;gap:6px;align-items:center;padding:8px 12px;border-radius:20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);font-size:11.5px;font-weight:500}
+.steps{margin:0 18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:12px 14px}
+.st{display:flex;gap:10px;align-items:flex-start;padding:5px 0;font-size:12px;color:rgba(255,255,255,.8)}
+.st i{width:20px;height:20px;border-radius:50%;flex:none;display:grid;place-items:center;font-style:normal;font-size:10.5px;font-weight:700;border:1px solid rgba(234,215,166,.5);color:var(--go2)}
+.st.dn i{background:var(--go);border-color:var(--go);color:var(--fo)}
+</style></head><body>
+<script src="kit.js"></script>
+<script>
+const nav = (a) => `<div class="nav">${[['home','Home'],['calendar','Routine'],['leaf','Herbs'],['bag','Plans'],['user','Profile']].map(([i,l])=> i===a?`<div class="on">${ic(i,18,2)}${l}</div>`:`<div>${ic(i,21,1.8)}</div>`).join('')}</div>`;
+
+const status = s => s==='done' ? `<span class="chip" style="background:#E3EDE4;color:#2D6A45">${ic('check',12,2.6,'style="vertical-align:-2px"')} Done</span>`
+  : s==='due' ? `<span class="chip" style="background:var(--go);color:#fff">Prepare</span>`
+  : `<span class="chip" style="border:1px solid var(--li);color:var(--mu)">6:00 PM</span>`;
+
+const home = `<div class="s">${sb('#fff')}
+ <div class="hero"><div class="row btw"><div><div style="color:var(--go2);font-size:13px;opacity:.9">Good afternoon,</div><div class="serif" style="font-size:30px;font-weight:600;margin-top:2px">Namaste, Priya</div></div><div class="icb">${ic('bell',19)}<span class="dot"></span></div></div></div>
+ <div class="pcard"><div class="row btw"><span class="kick">Monthly Kashayam Plan</span><span class="mu" style="font-size:11.5px">Ends 24 Dec</span></div>
+  <div class="row btw" style="margin-top:8px;align-items:flex-end"><div class="serif" style="font-size:26px;font-weight:600">Day 05 <span style="font-size:16px;color:var(--mu);font-weight:500">of 30</span></div><div style="text-align:right"><b style="font-size:18px">12</b><span class="mu">/90</span><div class="mu" style="font-size:11px">servings</div></div></div>
+  <div class="bar"><i></i></div>
+  <div class="row btw mu" style="font-size:11.5px"><span>${ic('flame',13,2,'style="vertical-align:-2px;color:var(--go)"')} 4-day streak</span><span>25 days left</span></div></div>
+ <div class="sec row btw"><div class="serif" style="font-size:19px;font-weight:600">Today’s ritual</div><span class="mu" style="font-size:12px">Mon, 30 Nov</span></div>
+ ${SLOTS.map(s=>`<div class="slot" ${s.status==='due'?'style="border-color:var(--go);box-shadow:0 0 0 3px rgba(184,143,62,.12)"':''}><div class="thumb cover" style="background-image:url(${img(s.herb)})"></div><div style="flex:1;min-width:0"><div class="mu" style="font-size:11px;font-weight:500">${s.label} · ${s.meal}</div><div style="font-weight:600;font-size:14px;margin-top:3px">${s.blend}</div></div>${status(s.status)}</div>`).join('')}
+ <div class="row" style="gap:10px;margin:6px 18px 0">${[['timer','Brew guide'],['calendar','Calendar'],['truck','Track box']].map(([i,l])=>`<div style="flex:1;border:1px dashed #D5C8AC;border-radius:16px;padding:10px 0;text-align:center;font-size:11.5px;font-weight:500;color:var(--fo)"><div style="color:var(--go);margin-bottom:4px">${ic(i,19)}</div>${l}</div>`).join('')}</div>
+ ${nav('home')}${gb('rgba(0,0,0,.8)')}</div>`;
+
+const herbs = `<div class="s">${sb('#1C2520')}
+ <div class="top"><div class="row btw"><div><div class="kick">Our ingredients</div><div class="serif" style="font-size:27px;font-weight:600;margin-top:4px">Herb Library</div></div>
+ <div class="row" style="gap:6px;background:var(--fo);color:#fff;border-radius:20px;padding:9px 14px;font-weight:600;font-size:12.5px">${ic('plus',16,2.2)}Add herb</div></div>
+ <div class="search">${ic('search',18)}<span style="flex:1">Search herbs, Latin names…</span>${ic('filter',18)}</div>
+ <div class="chips"><span class="a">All · 24</span><span>Leaves</span><span>Seeds</span><span>Roots</span><span>Barks</span></div></div>
+ <div class="grid">${HERBS.map(h=>`<div class="hc"><div class="im cover" style="background-image:url(${img(h.id)})"><span class="tag">${h.type}</span></div><div style="padding:9px 5px 0"><div class="serif" style="font-size:16px;font-weight:600">${h.name} <span style="font-family:Inter;font-size:11px;color:var(--mu);font-weight:400">${h.local}</span></div><div class="mu" style="font-size:11px;font-style:italic;margin-top:2px">${h.latin}</div></div></div>`).join('')}</div>
+ ${nav('leaf')}${gb()}</div>`;
+
+const plans = `<div class="s">${sb('#1C2520')}
+ <div class="top"><div class="row btw"><div class="icb" style="border-color:var(--li)">${ic('back',20)}</div><span class="kick">Step 1 of 3</span><div style="width:40px"></div></div>
+ <div class="serif" style="font-size:27px;font-weight:600;margin-top:16px;line-height:1.15">Choose your<br>Kashayam plan</div>
+ <div class="mu" style="margin-top:8px">3 powder sachets a day, packed day-wise in one box.</div></div>
+ <div style="height:18px"></div>
+ ${PLANS.map(p=>`<div class="plan ${p.pop?'sel':''}">${p.pop?'<span class="rib">MOST POPULAR</span>':''}<span class="rad"></span><div style="flex:1"><div style="font-weight:600;font-size:15px">${p.name}</div><div style="font-size:11.5px;opacity:.7;margin-top:2px">${p.days} days · ${p.sachets} sachets</div></div><div style="text-align:right"><div class="serif" style="font-size:19px;font-weight:600">${p.price}</div><div style="font-size:11px;${p.pop?'color:var(--go2)':'color:var(--go)'};font-weight:600">${p.pop?p.per:p.note}</div></div></div>`).join('')}
+ <div style="padding:8px 22px 0"><div class="kick" style="margin-bottom:10px">Every box includes</div>
+ <div class="inc"><b>${ic('package',16)}</b>Day-wise labelled sachets</div><div class="inc"><b>${ic('bell',16)}</b>Morning, afternoon &amp; evening reminders</div></div>
+ <div class="cta"><div class="row btw" style="margin-bottom:10px;font-size:12px"><span class="mu">Monthly · incl. GST</span><span style="color:#2D6A45;font-weight:600">${ic('truck',14,2,'style="vertical-align:-3px"')} Free delivery</span></div><div class="btn dark">Continue · ₹1,500 ${ic('chevR',18,2.2)}</div></div>${gb()}</div>`;
+
+const R = 96, C = 2*Math.PI*R;
+const timer = `<div class="s dark" style="background:var(--fo)">${sb('#fff')}
+ <div class="top row btw"><div class="icb">${ic('back',20)}</div><div class="serif" style="font-size:18px;font-weight:600">Preparation</div><div class="icb">${ic('more',20)}</div></div>
+ <div class="row" style="gap:12px;margin:18px 18px 0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:10px"><div class="thumb cover" style="background-image:url(${img('methi')})"></div><div style="flex:1"><div style="color:var(--go2);font-size:11px;font-weight:600;letter-spacing:.1em">DAY 05 · AFTERNOON</div><div class="serif" style="font-size:17px;font-weight:600;margin-top:3px">Methi seed powder</div></div><span class="chip" style="background:rgba(184,143,62,.2);color:var(--go2)">1 sachet</span></div>
+ <div class="row" style="gap:8px;justify-content:center;margin-top:14px"><span class="pill">${ic('droplet',14)}150 ml</span><span class="pill">${ic('thermo',14)}80–90 °C</span><span class="pill">${ic('timer',14)}3 min rest</span></div>
+ <div style="position:relative;width:224px;height:224px;margin:18px auto 0"><svg width="224" height="224" style="transform:rotate(-90deg)"><circle cx="112" cy="112" r="${R}" stroke="rgba(255,255,255,.1)" stroke-width="10" fill="none"/><circle cx="112" cy="112" r="${R}" stroke="url(#g)" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*.45}"/><defs><linearGradient id="g"><stop offset="0" stop-color="#EAD7A6"/><stop offset="1" stop-color="#B88F3E"/></linearGradient></defs></svg>
+ <div style="position:absolute;inset:0;display:grid;place-items:center;text-align:center"><div><div class="serif" style="font-size:50px;font-weight:600;letter-spacing:.02em">01:21</div><div style="font-size:12px;color:rgba(255,255,255,.6)">let it rest · of 3:00</div></div></div></div>
+ <div class="row" style="justify-content:center;gap:14px;margin-top:16px"><div class="icb" style="width:52px;height:52px">${ic('reset',20)}</div><div class="icb" style="width:64px;height:64px;background:var(--go);border:none;color:var(--fo)">${ic('pause',24,2.6)}</div><div class="icb" style="width:52px;height:52px">${ic('cup',20)}</div></div>
+ <div class="steps" style="margin-top:16px">${STEPS.slice(0,3).map((t,i)=>`<div class="st ${i<2?'dn':''}"><i>${i<2?ic('check',11,3):i+1}</i>${t}</div>`).join('')}</div>
+ <div style="position:absolute;left:18px;right:18px;bottom:32px"><div class="btn" style="background:#FFFCF6;color:var(--fo)">${ic('check',18,2.4)} Mark afternoon as completed</div></div>${gb('rgba(255,255,255,.8)')}</div>`;
+
+renderBoard({ num: '01', name: 'Vana — Forest & Gold', titleFont: "'Playfair Display',serif", boardBg: '#E9E0CC', boardInk: '#1F3A2C',
+  tagline: 'Heritage Ayurveda. Deep forest green with warm gold accents, elegant serif headings and a floating pill navigation bar. Closest to the PDF reference, refined and calmer.',
+  fonts: '<strong>Headings</strong> Playfair Display<br><strong>Body</strong> Inter<br><strong>Nav</strong> Floating pill, 5 tabs',
+  swatches: [['#1F3A2C','Forest'],['#B88F3E','Gold'],['#F5EFE3','Ivory'],['#FFFCF6','Card'],['#1C2520','Ink']],
+  screens: [{label:'Home dashboard',html:home},{label:'Herb library (add your own)',html:herbs},{label:'Choose plan',html:plans},{label:'Powder preparation timer',html:timer}] });
+</script></body></html>

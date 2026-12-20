@@ -1,0 +1,168 @@
+{
+ "mint": {
+  "drop": [
+   "mint_2.webp"
+  ]
+ },
+ "fennel": {
+  "drop": [
+   "fennel_1.webp"
+  ]
+ },
+ "garlic": {
+  "drop": [
+   "garlic_0.webp",
+   "garlic_2.webp"
+  ]
+ },
+ "flaxseed": {
+  "drop": [
+   "flaxseed_0.webp",
+   "flaxseed_1.webp",
+   "flaxseed_2.webp"
+  ]
+ },
+ "licorice": {
+  "drop": [
+   "licorice_3.webp"
+  ]
+ },
+ "carrot": {
+  "drop": [
+   "carrot_1.webp"
+  ]
+ },
+ "spinach": {
+  "drop": [
+   "spinach_1.webp"
+  ]
+ },
+ "chia": {
+  "drop": [
+   "chia_1.webp"
+  ]
+ },
+ "sesame": {
+  "drop": [
+   "sesame_1.webp"
+  ]
+ },
+ "manathakkali": {
+  "drop": [
+   "manathakkali_1.webp"
+  ]
+ },
+ "peepal": {
+  "drop": [
+   "peepal_2.webp"
+  ]
+ },
+ "ashoka": {
+  "drop": [
+   "ashoka_1.webp"
+  ]
+ },
+ "chicory": {
+  "drop": [
+   "chicory_1.webp"
+  ]
+ },
+ "marigold": {
+  "drop": [
+   "marigold_1.webp",
+   "marigold_2.webp"
+  ]
+ },
+ "nigella": {
+  "drop": [
+   "nigella_1.webp"
+  ]
+ },
+ "celery": {
+  "drop": [
+   "celery_1.webp",
+   "celery_3.webp"
+  ]
+ },
+ "poppyseed": {
+  "drop": [
+   "poppyseed_2.webp"
+  ]
+ },
+ "thyme": {
+  "drop": [
+   "thyme_2.webp"
+  ]
+ },
+ "oregano": {
+  "drop": [
+   "oregano_1.webp"
+  ]
+ },
+ "sage": {
+  "drop": [
+   "sage_0.webp",
+   "sage_1.webp"
+  ]
+ },
+ "baobab": {
+  "drop": [
+   "baobab_2.webp"
+  ]
+ },
+ "rosehip": {
+  "drop": [
+   "rosehip_1.webp"
+  ]
+ },
+ "dates": {
+  "drop": [
+   "dates_1.webp"
+  ]
+ },
+ "tulsi": {
+  "drop": [
+   "tulsi_2.webp"
+  ]
+ },
+ "coriander": {
+  "drop": [
+   "coriander_1.webp"
+  ]
+ },
+ "blackpepper": {
+  "drop": [
+   "blackpepper_2.webp"
+  ]
+ },
+ "aloevera": {
+  "drop": [
+   "aloevera_1.webp"
+  ]
+ },
+ "guava": {
+  "drop": [
+   "guava_1.webp"
+  ]
+ },
+ "vasaka": {
+  "drop": [
+   "vasaka_1.webp"
+  ]
+ },
+ "cumin": {
+  "drop": [
+   "cumin_1.webp"
+  ]
+ },
+ "turmeric": {
+  "drop": [
+   "turmeric_1.webp"
+  ]
+ },
+ "ajwain": {
+  "drop": [
+   "ajwain_1.webp"
+  ]
+ }
+}

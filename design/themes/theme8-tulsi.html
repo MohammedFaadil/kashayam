@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Theme 8 Tulsi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+.s{--bg:#F7F9F6;--card:#FFFFFF;--em:#12694F;--em2:#E2F3EA;--co:#FF8A5B;--co2:#FFE9DF;--sky:#E5F0FB;--la:#EEEAFB;--ink:#14211B;--mu:#77847D;--li:#E8EDEA;
+ position:absolute;inset:0;background:var(--bg);font-family:Outfit,sans-serif;color:var(--ink);font-size:13.5px}
+.row{display:flex;align-items:center}.btw{justify-content:space-between}
+.mu{color:var(--mu)}
+.top{padding:48px 20px 0}
+.icb{width:42px;height:42px;border-radius:50%;background:var(--card);border:1px solid var(--li);display:grid;place-items:center;position:relative}
+.card{background:var(--card);border-radius:22px;border:1px solid var(--li)}
+.nav{position:absolute;left:0;right:0;bottom:0;height:92px;padding-bottom:24px;background:var(--card);border-top:1px solid var(--li);display:flex;justify-content:space-around;align-items:center;z-index:10}
+.nav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--mu);font-weight:500}
+.nav i{width:58px;height:32px;border-radius:16px;display:grid;place-items:center;font-style:normal}
+.nav .on{color:var(--ink);font-weight:700}.nav .on i{background:var(--em2);color:var(--em)}
+.car{display:flex;gap:12px;padding:0 20px;overflow:hidden}
+.tc{width:150px;height:206px;border-radius:24px;flex:none;position:relative;overflow:hidden}
+.tc .lb{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:16px;padding:8px 10px}
+.bdg{position:absolute;top:10px;left:10px;font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:10px}
+.qa{flex:1;text-align:center;font-size:11px;font-weight:500}
+.qa b{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;margin:0 auto 6px}
+.seg{display:flex;background:var(--em2);border-radius:16px;padding:4px;margin-top:14px}
+.seg span{flex:1;text-align:center;padding:9px 0;border-radius:12px;font-weight:600;color:var(--em)}
+.seg .a{background:var(--card);color:var(--ink);box-shadow:0 2px 8px -2px rgba(18,105,79,.25)}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px 20px}
+.hc .im{height:168px;border-radius:22px;position:relative}
+.fav{position:absolute;top:9px;right:9px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--em)}
+.fab{position:absolute;right:18px;bottom:108px;height:54px;border-radius:18px;background:var(--em);color:#fff;display:flex;gap:8px;align-items:center;padding:0 18px 0 16px;font-weight:600;font-size:14px;box-shadow:0 12px 24px -8px rgba(18,105,79,.6);z-index:11}
+.btn{height:54px;border-radius:27px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px}
+.chk{display:flex;gap:10px;align-items:center;padding:6px 0;font-size:13px}
+.chk b{width:22px;height:22px;border-radius:50%;background:var(--em2);color:var(--em);display:grid;place-items:center;flex:none}
+</style></head><body>
+<script src="kit.js"></script>
+<script>
+const nav = a => `<div class="nav">${[['home','Home'],['calendar','Routine'],['leaf','Herbs'],['bag','Plans'],['user','Profile']].map(([i,l])=>`<div class="${i===a?'on':''}"><i>${ic(i,21,i===a?2.2:1.8)}</i>${l}</div>`).join('')}</div>`;
+
+const bd = {done:['var(--em2)','var(--em)','✓ Done'],due:['var(--co)','#fff','Due now'],next:['rgba(255,255,255,.92)','#6A55C9','6:00 PM']};
+const home = `<div class="s">${sb('#14211B')}
+ <div class="top"><div class="row btw"><div><div class="mu" style="font-size:13px">Monday, 30 Nov</div><div style="font-size:25px;font-weight:700;letter-spacing:-.01em;margin-top:1px">Namaste, Priya 🌿</div></div><div class="icb">${ic('bell',20)}<span style="position:absolute;top:10px;right:11px;width:8px;height:8px;border-radius:50%;background:var(--co)"></span></div></div>
+ <div class="card" style="margin-top:16px;padding:14px 16px;background:var(--em);color:#fff;border:none">
+  <div class="row btw"><span style="font-size:12px;opacity:.8;font-weight:500">Monthly plan · Day 5 of 30</span><span style="font-size:12px;font-weight:600;background:rgba(255,255,255,.16);padding:4px 9px;border-radius:10px">🔥 4 days</span></div>
+  <div class="row" style="gap:3px;margin-top:12px">${Array.from({length:30},(_,i)=>`<i style="flex:1;height:22px;border-radius:4px;background:${i<4?'#9BE3BF':i===4?'#fff':'rgba(255,255,255,.16)'}"></i>`).join('')}</div>
+  <div class="row btw" style="margin-top:10px;font-size:12px"><span><b style="font-size:16px">12</b> / 90 servings</span><span style="opacity:.8">25 days left</span></div></div></div>
+ <div class="row btw" style="padding:18px 20px 10px"><b style="font-size:17px">Today’s cups</b><span style="color:var(--em);font-weight:600;font-size:12.5px">Full day</span></div>
+ <div class="car">${SLOTS.map(s=>`<div class="tc cover" style="background-image:url(${img(s.herb)})"><span class="bdg" style="background:${bd[s.status][0]};color:${bd[s.status][1]}">${bd[s.status][2]}</span><div class="lb"><div style="font-size:10.5px;font-weight:600;color:var(--mu)">${s.label} · ${s.time}</div><div style="font-weight:700;font-size:13.5px;line-height:1.2;margin-top:1px">${s.blend}</div></div></div>`).join('')}</div>
+ <div class="row" style="padding:16px 14px 0">${[['scan','Scan box','var(--em2)','var(--em)'],['timer','Brew guide','var(--co2)','#D9612F'],['calendar','Calendar','var(--sky)','#2A7BB8'],['truck','Track','var(--la)','#6A55C9']].map(([i,l,bg,c])=>`<div class="qa"><b style="background:${bg};color:${c}">${ic(i,22,2)}</b>${l}</div>`).join('')}</div>
+ ${nav('home')}${gb()}</div>`;
+
+const herbs = `<div class="s">${sb('#14211B')}
+ <div class="top"><div class="row btw"><div style="font-size:26px;font-weight:700">Herbs</div><div class="row" style="gap:8px"><div class="icb">${ic('search',19)}</div><div class="icb">${ic('filter',19)}</div></div></div>
+ <div class="mu" style="margin-top:2px">24 herbs, each ground into fine powder</div>
+ <div class="seg"><span class="a">All</span><span>Leaves</span><span>Seeds</span><span>Roots</span></div></div>
+ <div class="pg">${['tulsi','peepal','betel','methi'].map(id=>HERBS.find(h=>h.id===id)).map(h=>`<div class="hc"><div class="im cover" style="background-image:url(${img(h.id)})"><span class="fav">${ic('heart',15,2)}</span><span class="bdg" style="background:rgba(255,255,255,.92);color:var(--em);top:auto;bottom:9px">${h.type}</span></div><div style="padding:8px 4px 0"><div style="font-weight:700;font-size:16px">${h.name} <span class="mu" style="font-weight:400;font-size:12.5px">${h.local}</span></div><div class="mu" style="font-size:11.5px;font-style:italic">${h.latin}</div></div></div>`).join('')}</div>
+ <div class="fab">${ic('plus',20,2.4)}Add herb</div>
+ ${nav('leaf')}${gb()}</div>`;
+
+const plans = `<div class="s">${sb('#14211B')}
+ <div class="top"><div class="row btw"><div class="icb">${ic('back',20)}</div><b style="font-size:17px">Your plan</b><div class="icb">${ic('more',20)}</div></div>
+ <div class="seg" style="margin-top:18px">${PLANS.map(p=>`<span class="${p.pop?'a':''}">${p.days} days</span>`).join('')}</div></div>
+ <div class="card" style="margin:14px 20px 0;overflow:hidden">
+  <div class="row" style="height:120px;gap:3px">${['tulsi','methi','turmeric'].map(i=>`<div class="cover" style="flex:1;height:100%;background-image:url(${img(i)})"></div>`).join('')}</div>
+  <div style="padding:14px 16px">
+   <div class="row btw"><div><span class="bdg" style="position:static;background:var(--co2);color:#D9612F;display:inline-block">★ Most popular</span><div style="font-size:22px;font-weight:700;margin-top:6px">Monthly ritual</div><div class="mu" style="font-size:12.5px">30 days · 90 powder sachets</div></div>
+   <div style="text-align:right"><div style="font-size:28px;font-weight:800;color:var(--em)">₹1,500</div><div class="mu" style="font-size:12px">₹50 a day</div></div></div>
+   <div style="border-top:1px solid var(--li);margin-top:12px;padding-top:8px">${['3 sachets a day, packed day-wise','Morning, afternoon & evening reminders','Brew timer & progress tracking','Free delivery · GST included'].map(t=>`<div class="chk"><b>${ic('check',12,3)}</b>${t}</div>`).join('')}</div></div></div>
+ <div class="mu" style="text-align:center;font-size:12px;margin-top:12px">Save 5% on 60 days · Save 10% on 90 days</div>
+ <div style="position:absolute;left:20px;right:20px;bottom:34px"><div class="btn" style="background:var(--em);color:#fff">Continue to address ${ic('chevR',18,2.4)}</div></div>${gb()}</div>`;
+
+const R2=92, C2=2*Math.PI*R2;
+const timer = `<div class="s">${sb('#14211B')}
+ <div class="top"><div class="row btw"><div class="icb">${ic('back',20)}</div><b style="font-size:17px">Brew your cup</b><div class="icb">${ic('more',20)}</div></div>
+ <div class="row" style="gap:6px;margin-top:18px">${[1,2,3,4].map(n=>`<div style="flex:1;height:6px;border-radius:6px;background:${n<3?'var(--em)':n===3?'#7CC8A4':'var(--li)'}"></div>`).join('')}</div>
+ <div class="row btw" style="margin-top:8px;font-size:12px"><span style="font-weight:600;color:var(--em)">Step 3 of 4</span><span class="mu">Methi seed powder · Afternoon</span></div></div>
+ <div style="position:relative;width:220px;height:220px;margin:20px auto 0"><svg width="220" height="220" style="transform:rotate(-90deg)"><circle cx="110" cy="110" r="${R2}" stroke="var(--em2)" stroke-width="18" fill="none"/><circle cx="110" cy="110" r="${R2}" stroke="var(--em)" stroke-width="18" fill="none" stroke-linecap="round" stroke-dasharray="${C2}" stroke-dashoffset="${C2*.45}"/></svg>
+  <div class="cover" style="position:absolute;inset:36px;border-radius:50%;background-image:url(${img('methi')})"></div><div style="position:absolute;inset:36px;border-radius:50%;background:rgba(255,255,255,.82);display:grid;place-items:center;text-align:center"><div><div style="font-size:42px;font-weight:700;line-height:1">01:21</div><div class="mu" style="font-size:12px;margin-top:4px">of 3:00</div></div></div></div>
+ <div class="card" style="margin:20px 20px 0;padding:16px"><div style="font-size:11.5px;font-weight:600;color:var(--em)">STEP 3</div><div style="font-size:18px;font-weight:700;margin-top:2px">Stir well and let it rest</div><div class="mu" style="font-size:12.5px;margin-top:4px">Keep the cup covered for 3 minutes so the powder settles.</div>
+  <div class="row" style="gap:8px;margin-top:12px">${[['droplet','150 ml','var(--sky)','#2A7BB8'],['thermo','80–90 °C','var(--co2)','#D9612F'],['timer','3 min','var(--em2)','var(--em)']].map(([i,l,bg,c])=>`<span class="row" style="gap:5px;background:${bg};color:${c};font-weight:600;font-size:12px;padding:7px 10px;border-radius:12px">${ic(i,14,2.2)}${l}</span>`).join('')}</div></div>
+ <div class="row" style="position:absolute;left:20px;right:20px;bottom:34px;gap:10px"><div class="btn" style="width:54px;border:1px solid var(--li);background:var(--card)">${ic('pause',20,2.6)}</div><div class="btn" style="flex:1;border:1.5px solid var(--em);color:var(--em)">Back</div><div class="btn" style="flex:1.4;background:var(--em);color:#fff">Next step ${ic('chevR',18,2.4)}</div></div>${gb()}</div>`;
+
+renderBoard({ num: '08', series: 'Round 2 · Theme 8 · Theme 3 style, photo-first', name: 'Tulsi — Fresh Emerald', titleFont: "Outfit,sans-serif;font-weight:700", boardBg: '#E4EEE8', boardInk: '#14211B',
+  tagline: 'Clean white and emerald with Android-style (Material) navigation. Today’s three herbs appear as tall photo cards you swipe through, herbs show in a large photo grid, and the brew guide walks through steps one at a time.',
+  fonts: '<strong>Headings &amp; body</strong> Outfit<br><strong>Photos</strong> Tall cards, swipeable<br><strong>Nav</strong> Android Material bar',
+  swatches: [['#12694F','Emerald'],['#E2F3EA','Mint'],['#FF8A5B','Coral'],['#E5F0FB','Sky'],['#F7F9F6','Paper']],
+  screens: [{label:'Home dashboard',html:home},{label:'Herb library (add your own)',html:herbs},{label:'Plan detail',html:plans},{label:'Step-by-step brew guide',html:timer}] });
+</script></body></html>

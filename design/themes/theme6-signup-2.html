@@ -1,0 +1,73 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Theme 6 Signup 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=block" rel="stylesheet">
+<link rel="stylesheet" href="theme6.css">
+<style>
+.otp{display:flex;gap:8px;margin-top:26px}
+.otp div{flex:1;height:58px;border-radius:16px;background:var(--card);display:grid;place-items:center;font-size:24px;font-weight:800;box-shadow:0 6px 18px -12px rgba(23,35,29,.35);border:1.5px solid transparent}
+.otp .f{border-color:var(--gr);box-shadow:0 0 0 4px rgba(47,125,91,.12)}
+.kp{position:absolute;left:0;right:0;bottom:0;background:#E4EAE6;padding:8px 6px 30px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.kp div{height:46px;border-radius:10px;background:#fff;display:grid;place-items:center;font-size:21px;font-weight:600;box-shadow:0 1px 0 rgba(0,0,0,.12)}
+.kp div small{display:block;font-size:8.5px;font-weight:600;color:var(--mu);letter-spacing:.12em;margin-top:-4px;text-align:center}
+.goal{border-radius:22px;padding:12px;position:relative;border:2px solid transparent;height:142px;display:flex;flex-direction:column;justify-content:space-between}
+.goal.sel{border-color:var(--gr)}
+.gph{width:54px;height:54px;border-radius:50%;border:3px solid #fff;box-shadow:0 6px 12px -6px rgba(0,0,0,.3)}
+.ck{position:absolute;top:10px;right:10px;width:24px;height:24px;border-radius:50%;border:2px solid rgba(23,35,29,.15);background:rgba(255,255,255,.7);display:grid;place-items:center}
+.goal.sel .ck{background:var(--gr);border-color:var(--gr);color:#fff}
+.rem{border-radius:20px;padding:12px;display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.ri{width:42px;height:42px;border-radius:14px;background:rgba(255,255,255,.75);display:grid;place-items:center;flex:none}
+.tp{background:#fff;border-radius:11px;padding:6px 10px;font-weight:700;font-size:12px;display:flex;gap:5px;align-items:center}
+.notif{background:#fff;border-radius:20px;padding:12px 14px;box-shadow:0 16px 30px -14px rgba(23,35,29,.35)}
+</style></head><body>
+<script src="kit.js"></script>
+<script>
+const head = (n, title, sub) => `<div class="top"><div class="row btw"><div class="icb">${ic('back',20)}</div><span style="font-weight:700;font-size:12.5px;color:var(--gr)">Step ${n} of 3</span><span style="font-weight:700;color:var(--mu);width:42px;text-align:right">${n>1?'Skip':''}</span></div>
+ <div class="steps" style="margin-top:16px">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</div>
+ <div class="h1" style="margin-top:20px">${title}</div><div class="sub" style="margin-top:6px">${sub}</div></div>`;
+
+const otp = `<div class="s">${sb('#17231D')}
+ <div class="top"><div class="icb">${ic('back',20)}</div>
+ <div style="width:58px;height:58px;border-radius:20px;background:var(--gr2);color:var(--gr);display:grid;place-items:center;margin-top:22px">${ic('shield',28,2)}</div>
+ <div class="h1" style="margin-top:16px">Verify your number</div>
+ <div class="sub" style="margin-top:6px">Enter the 6-digit code sent to<br><b style="color:var(--ink)">+91 98765 43210</b> · <b style="color:var(--gr)">Edit</b></div>
+ <div class="otp">${['4','8','2','7','',''].map((d,i)=>`<div class="${i===4?'f':''}">${d}${i===4?'<span style="width:2px;height:24px;background:var(--gr);display:block"></span>':''}</div>`).join('')}</div>
+ <div class="row btw" style="margin-top:16px;font-size:12.5px"><span class="mu">Didn’t get it?</span><span style="font-weight:700;color:var(--mu)">Resend in <span style="color:var(--gr)">00:24</span></span></div>
+ <div class="btn pri" style="margin-top:20px;opacity:.55">Verify &amp; continue</div></div>
+ <div class="kp">${[['1',''],['2','ABC'],['3','DEF'],['4','GHI'],['5','JKL'],['6','MNO'],['7','PQRS'],['8','TUV'],['9','WXYZ']].map(([n,l])=>`<div><div style="text-align:center;line-height:1.1">${n}<small>${l}</small></div></div>`).join('')}<div style="background:transparent;box-shadow:none"></div><div>0</div><div style="background:transparent;box-shadow:none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#17231D" stroke-width="1.8" stroke-linejoin="round"><path d="M21 5H9l-6 7 6 7h12z"/><path d="m12 9 6 6M18 9l-6 6"/></svg></div></div>
+ ${gb()}</div>`;
+
+const profile = `<div class="s">${sb('#17231D')}
+ ${head(1,'Tell us about you','This helps us personalise your routine.')}
+ <div style="padding:0 20px">
+  <div class="row" style="gap:14px;margin-top:18px"><div style="width:72px;height:72px;border-radius:24px;background:var(--gr2);color:var(--gr);display:grid;place-items:center;font-size:28px;font-weight:800;position:relative">P<span style="position:absolute;right:-6px;bottom:-6px;width:28px;height:28px;border-radius:10px;background:var(--gr);color:#fff;border:3px solid var(--bg);display:grid;place-items:center"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span></div><div><b style="font-size:14px">Add a photo</b><div class="mu" style="font-size:12px;margin-top:2px">Optional</div></div></div>
+  <div class="lab">Full name</div><div class="field focus">Priya Raman<span style="width:2px;height:20px;background:var(--gr);margin-left:-8px"></span></div>
+  <div class="row" style="gap:10px"><div style="width:96px"><div class="lab">Age</div><div class="field">28</div></div><div style="flex:1"><div class="lab">PIN code</div><div class="field">560001<span style="margin-left:auto;color:var(--gr)">${ic('check',16,2.6)}</span></div></div></div>
+  <div class="lab">Gender</div><div class="pills"><span class="a">Female</span><span>Male</span><span>Other</span><span>Prefer not to say</span></div>
+  <div class="lab">Diet</div><div class="pills"><span class="a">${ic('leaf',13,2.4,'style="vertical-align:-2px"')} Vegetarian</span><span>Vegan</span><span>No preference</span></div></div>
+ <div class="bottom"><div class="btn pri">Continue ${ic('chevR',18,2.4)}</div></div>${gb()}</div>`;
+
+const goals = `<div class="s">${sb('#17231D')}
+ ${head(2,'What’s your wellness focus?','Pick one or more and we’ll suggest a routine.')}
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:18px 20px 0">
+  ${[['Digestion','After-meal comfort','methi','var(--pe)',1],['Immunity','Everyday defence','tulsi','var(--gr2)',1],['Sleep &amp; calm','Wind down at night','betel','var(--la)',0],['Energy','Daily vitality','turmeric','var(--bu)',0]].map(([t,d,id,bg,s])=>`<div class="goal ${s?'sel':''}" style="background:${bg}"><span class="ck">${s?ic('check',13,3.2):''}</span><div class="gph cover" style="background-image:url(${img(id)})"></div><div><b style="font-size:14.5px">${t}</b><div class="mu" style="font-size:11px;margin-top:1px">${d}</div></div></div>`).join('')}</div>
+ <div class="card" style="margin:14px 20px 0;padding:12px 14px;background:var(--sky);box-shadow:none"><div class="row" style="gap:10px;align-items:flex-start"><span style="color:#2A7BB8;margin-top:1px">${ic('shield',18,2.2)}</span><div style="font-size:12px;line-height:1.45"><b>Pregnant, nursing or on medication?</b><div class="mu" style="margin-top:2px">Please check with your doctor before starting any herbal routine.</div></div></div>
+  <div class="row" style="gap:8px;margin-top:10px;font-size:12px;font-weight:700"><span style="width:20px;height:20px;border-radius:6px;background:var(--gr);color:#fff;display:grid;place-items:center">${ic('check',12,3.2)}</span>I understand</div></div>
+ <div class="bottom"><div class="btn pri">Continue · 2 selected ${ic('chevR',18,2.4)}</div></div>${gb()}</div>`;
+
+const sl = [['sunrise','Morning','Before breakfast','7:00 AM','var(--pe)','#C8642B',1],['sun','Afternoon','After lunch','1:00 PM','var(--bu)','#A07A06',1],['moon','Evening','Before dinner','6:00 PM','var(--la)','#6A55C9',1]];
+const remind = `<div class="s">${sb('#17231D')}
+ ${head(3,'When should we remind you?','One reminder for each cup. Change these anytime.')}
+ <div style="padding:18px 20px 0">${sl.map(([i,t,d,tm,bg,c,on])=>`<div class="rem" style="background:${bg}"><div class="ri" style="color:${c}">${ic(i,21,2.1)}</div><div style="flex:1"><b style="font-size:14px">${t}</b><div class="mu" style="font-size:11px">${d}</div></div><div class="tp">${ic('clock',13,2.2)}${tm}</div><div class="tog ${on?'on':''}"></div></div>`).join('')}
+ <div class="mu" style="font-size:11px;font-weight:700;letter-spacing:.08em;margin:14px 0 8px 4px">PREVIEW</div>
+ <div class="notif"><div class="row" style="gap:8px"><span style="width:20px;height:20px;border-radius:6px;background:var(--gr);color:#fff;display:grid;place-items:center">${ic('leaf',12,2.4)}</span><span class="mu" style="font-size:11px;font-weight:600">Kashayam · now</span></div>
+  <b style="display:block;font-size:13.5px;margin-top:7px">Time for your morning cup 🌿</b><div class="mu" style="font-size:12px;margin-top:1px">Tulsi &amp; Peepal blend · before breakfast</div>
+  <div class="row" style="gap:16px;margin-top:9px;font-size:12px;font-weight:700;color:var(--gr)"><span>Mark done</span><span>Snooze 15 min</span><span>How to prepare</span></div></div></div>
+ <div class="bottom"><div class="btn pri">${ic('bell',18,2.2)} Allow notifications</div><div class="btn ghost">Maybe later</div></div>${gb()}</div>`;
+
+renderBoard({ num: '06', series: 'Theme 6 · Pudina Plus · First-time user flow, part 2 of 2', name: 'Verify & set up', titleFont: "'Plus Jakarta Sans',sans-serif;font-weight:800;letter-spacing:-.02em", boardBg: '#E3ECE5', boardInk: '#17231D',
+  tagline: 'After login: OTP check with the number keypad, then three quick setup steps (profile, wellness focus with a safety note, and reminder times with a notification preview) before landing on the home dashboard.',
+  fonts: '<strong>Font</strong> Plus Jakarta Sans<br><strong>Flow</strong> OTP → Profile → Focus → Reminders<br><strong>Progress</strong> 3-step bar, skippable',
+  swatches: [['#2F7D5B','Mint green'],['#DDF0E4','Mint tint'],['#FFE7D6','Morning'],['#FFF3C7','Afternoon'],['#E9E4FB','Evening']],
+  screens: [{label:'05 · OTP verification',html:otp},{label:'06 · Profile setup',html:profile},{label:'07 · Wellness focus',html:goals},{label:'08 · Reminder times',html:remind}] });
+</script></body></html>

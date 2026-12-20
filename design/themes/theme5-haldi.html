@@ -1,0 +1,84 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Theme 5 Haldi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
+<style>
+.s{--bg:#FFF7E8;--card:#FFFFFF;--ye:#F5B935;--ye2:#FFE6A6;--ink:#1D1A14;--gr:#2E6B3F;--grl:#CFE8C4;--co:#E9694A;--col:#FFD3C4;--mu:#6F6758;
+ position:absolute;inset:0;background:var(--bg);font-family:Inter,sans-serif;color:var(--ink);font-size:13px}
+.h{font-family:'Bricolage Grotesque',sans-serif}
+.row{display:flex;align-items:center}.btw{justify-content:space-between}
+.mu{color:var(--mu)}
+.bx{border:2px solid var(--ink);border-radius:18px;background:var(--card);box-shadow:4px 4px 0 var(--ink)}
+.top{padding:48px 18px 0}
+.icb{width:42px;height:42px;border-radius:14px;border:2px solid var(--ink);background:var(--card);display:grid;place-items:center;position:relative}
+.tag{display:inline-block;border:1.5px solid var(--ink);border-radius:20px;padding:4px 9px;font-size:10.5px;font-weight:700;background:var(--card)}
+.nav{position:absolute;left:14px;right:14px;bottom:28px;height:62px;border:2px solid var(--ink);border-radius:20px;background:var(--card);display:flex;justify-content:space-around;align-items:center;box-shadow:4px 4px 0 var(--ink);z-index:10}
+.nav div{width:44px;height:44px;display:grid;place-items:center;border-radius:14px}
+.nav .on{background:var(--ye);border:2px solid var(--ink);width:auto;padding:0 13px;display:flex;gap:6px;font-weight:800;font-size:12.5px;font-family:'Bricolage Grotesque',sans-serif}
+.sl{display:flex;gap:10px;align-items:center;padding:10px;margin:0 18px 12px}
+.thumb{width:50px;height:50px;border-radius:12px;border:2px solid var(--ink);flex:none}
+.btn{height:56px;border-radius:18px;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:16px;box-shadow:4px 4px 0 var(--ink);font-family:'Bricolage Grotesque',sans-serif}
+.search{display:flex;align-items:center;gap:10px;height:48px;padding:0 14px;margin-top:16px}
+.chips{display:flex;gap:8px;margin-top:14px}
+.chips span{padding:7px 13px;border-radius:20px;border:2px solid var(--ink);font-weight:700;background:var(--card);white-space:nowrap}
+.hl{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:16px 18px}
+.hc{padding:8px;border-radius:18px}
+.hc .im{height:100px;border-radius:12px;border:2px solid var(--ink)}
+.plan{display:flex;align-items:center;gap:12px;padding:13px 14px;margin:0 18px 12px;position:relative}
+.big{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;line-height:1;width:52px;text-align:center}
+.st{position:absolute;top:-12px;right:14px;background:var(--co);color:#fff;border:2px solid var(--ink);border-radius:10px;padding:3px 9px;font-size:10px;font-weight:800;transform:rotate(4deg);font-family:'Bricolage Grotesque',sans-serif;letter-spacing:.03em}
+</style></head><body>
+<script src="kit.js"></script>
+<script>
+const nav = a => `<div class="nav">${[['home','Home'],['calendar','Routine'],['leaf','Herbs'],['bag','Plans'],['user','Me']].map(([i,l])=> i===a?`<div class="on">${ic(i,19,2.4)}${l}</div>`:`<div>${ic(i,22,2)}</div>`).join('')}</div>`;
+
+const slotC = {m:'var(--col)',a:'var(--ye)',e:'var(--grl)'};
+const home = `<div class="s">${sb('#1D1A14')}
+ <div class="top"><div class="row btw"><div class="h" style="font-size:26px;font-weight:800;letter-spacing:-.02em">Hey Priya! ☀️</div><div class="icb">${ic('bell',19,2.2)}<span style="position:absolute;top:-5px;right:-5px;width:16px;height:16px;border-radius:50%;background:var(--co);border:2px solid var(--ink);font-size:9px;color:#fff;font-weight:800;display:grid;place-items:center">2</span></div></div>
+ <div class="bx" style="margin-top:16px;background:var(--ye);padding:16px;position:relative;overflow:hidden">
+  <svg width="120" height="120" viewBox="0 0 24 24" style="position:absolute;right:-18px;top:-14px;opacity:.18" fill="none" stroke="#1D1A14" stroke-width="1.2">${P.leaf}</svg>
+  <span class="tag">MONTHLY PLAN</span>
+  <div class="row" style="align-items:flex-end;gap:8px;margin-top:8px"><div class="h" style="font-size:58px;font-weight:800;line-height:.9;letter-spacing:-.03em">05</div><div class="h" style="font-size:18px;font-weight:700;padding-bottom:4px">/ 30 days</div></div>
+  <div style="height:14px;border:2px solid var(--ink);border-radius:10px;background:var(--card);margin-top:12px;overflow:hidden"><div style="width:13%;height:100%;background:var(--gr);border-right:2px solid var(--ink)"></div></div>
+  <div class="row btw" style="margin-top:9px;font-weight:700;font-size:12px"><span>12/90 servings</span><span>🔥 4-day streak</span></div></div></div>
+ <div class="row btw" style="padding:20px 18px 12px"><div class="h" style="font-size:20px;font-weight:800">Today’s 3 cups</div><span class="tag" style="background:var(--grl)">1 done</span></div>
+ ${SLOTS.map(s=>`<div class="sl bx" style="${s.status==='due'?'background:'+slotC[s.key]:''}"><div class="thumb cover" style="background-image:url(${img(s.herb)})"></div><div style="flex:1;min-width:0"><div style="font-size:11px;font-weight:700;${s.status==='due'?'':'color:var(--mu)'}">${s.label.toUpperCase()} · ${s.time}</div><div class="h" style="font-weight:700;font-size:16px;margin-top:2px">${s.blend}</div></div>
+ ${s.status==='done'?`<div style="width:34px;height:34px;border-radius:50%;background:var(--gr);border:2px solid var(--ink);color:#fff;display:grid;place-items:center">${ic('check',16,3.2)}</div>`:s.status==='due'?`<div style="background:var(--ink);color:var(--ye);border-radius:12px;padding:9px 11px;font-weight:800;font-size:12px" class="h">BREW →</div>`:`<span class="tag">LATER</span>`}</div>`).join('')}
+ ${nav('home')}${gb()}</div>`;
+
+const hbg = ['var(--grl)','var(--ye2)','var(--grl)','var(--ye)','var(--col)','var(--ye2)'];
+const herbs = `<div class="s">${sb('#1D1A14')}
+ <div class="top"><div class="row btw"><div class="h" style="font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1">Herb<br>Library 🌿</div><div class="bx row" style="gap:6px;background:var(--ye);padding:10px 14px;font-weight:800;border-radius:14px" >${ic('plus',18,2.8)}<span class="h">Add herb</span></div></div>
+ <div class="search bx" style="border-radius:16px;box-shadow:3px 3px 0 var(--ink)">${ic('search',19,2.2)}<span class="mu" style="flex:1;font-weight:500">Find a herb…</span>${ic('filter',19,2.2)}</div>
+ <div class="chips"><span style="background:var(--ink);color:var(--ye)">All 24</span><span>Leaves</span><span>Seeds</span><span>Roots</span></div></div>
+ <div class="hl">${HERBS.slice(0,6).map((h,i)=>`<div class="hc bx" style="background:${hbg[i]}"><div class="im cover" style="background-image:url(${img(h.id)})"></div><div style="padding:8px 3px 2px"><div class="h" style="font-weight:800;font-size:16px">${h.name}</div><div style="font-size:11px;font-weight:500;margin-top:1px">${h.local}</div><span class="tag" style="margin-top:7px">${h.part}</span></div></div>`).join('')}</div>
+ ${nav('leaf')}${gb()}</div>`;
+
+const pc = ['var(--col)','var(--ye)','var(--grl)','var(--ye2)'];
+const plans = `<div class="s">${sb('#1D1A14')}
+ <div class="top"><div class="row btw"><div class="icb">${ic('back',20,2.4)}</div><span class="tag" style="background:var(--ye)">STEP 1/3</span></div>
+ <div class="h" style="font-size:32px;font-weight:800;letter-spacing:-.03em;line-height:1.02;margin-top:16px">How long is<br>your ritual?</div>
+ <div class="mu" style="margin-top:8px;font-weight:500">3 powder sachets a day. One box. Zero fuss.</div></div>
+ <div style="height:20px"></div>
+ ${PLANS.map((p,i)=>`<div class="plan bx" style="${p.pop?'background:var(--ye);box-shadow:6px 6px 0 var(--ink)':''}">${p.pop?'<span class="st">★ MOST LOVED</span>':''}<div class="big" style="${p.pop?'':''}">${p.days}<div style="font-size:10px;font-weight:700;margin-top:3px">DAYS</div></div><div style="width:2px;align-self:stretch;background:var(--ink);opacity:.15"></div><div style="flex:1"><div class="h" style="font-weight:800;font-size:16px">${p.name}</div><div style="font-size:11.5px;font-weight:500;margin-top:2px">${p.sachets} sachets · ${p.per}</div></div><div style="text-align:right"><div class="h" style="font-weight:800;font-size:19px">${p.price}</div>${i>1?`<span class="tag" style="background:var(--grl);margin-top:3px;padding:2px 7px">${p.note}</span>`:''}</div></div>`).join('')}
+ <div class="row" style="gap:8px;margin:2px 18px 0;font-size:11.5px;font-weight:700">${['🚚 Free delivery','🧾 GST incl.','✅ FSSAI'].map(t=>`<span class="tag" style="flex:1;text-align:center;padding:7px 4px">${t}</span>`).join('')}</div>
+ <div style="position:absolute;left:18px;right:22px;bottom:34px"><div class="btn" style="background:var(--ink);color:var(--ye);box-shadow:4px 4px 0 var(--ye)">Continue · ₹1,500 →</div></div>${gb()}</div>`;
+
+const timer = `<div class="s" style="background:var(--ye)">${sb('#1D1A14')}
+ <div class="top"><div class="row btw"><div class="icb">${ic('back',20,2.4)}</div><span class="tag">AFTERNOON · DAY 5</span><div class="icb">${ic('more',20,2.4)}</div></div>
+ <div class="h" style="font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin-top:16px">Methi seed<br>powder ☕</div></div>
+ <div class="bx" style="margin:18px 18px 0;padding:18px 16px;text-align:center">
+  <div class="mu" style="font-weight:700;font-size:11px;letter-spacing:.12em">LET IT REST</div>
+  <div class="h" style="font-size:80px;font-weight:800;line-height:1;letter-spacing:-.04em;margin-top:6px">01:21</div>
+  <div class="row" style="gap:3px;margin-top:14px">${Array.from({length:18},(_,i)=>`<i style="flex:1;height:18px;border-radius:4px;border:1.5px solid var(--ink);background:${i<10?'var(--gr)':'var(--card)'}"></i>`).join('')}</div>
+  <div class="row btw" style="margin-top:8px;font-size:11px;font-weight:700"><span>1:39 done</span><span>3:00</span></div></div>
+ <div class="row" style="gap:10px;margin:16px 18px 0">${[['💧','150 ml','water'],['🌡️','80–90°C','hot'],['🥄','Stir','well']].map(([e,a,b])=>`<div class="bx" style="flex:1;padding:10px 6px;text-align:center;box-shadow:3px 3px 0 var(--ink)"><div style="font-size:18px">${e}</div><div class="h" style="font-weight:800;font-size:15px">${a}</div><div style="font-size:10.5px;font-weight:600" class="mu">${b}</div></div>`).join('')}</div>
+ <div class="bx row" style="margin:16px 18px 0;padding:12px 14px;gap:10px;background:var(--grl);box-shadow:3px 3px 0 var(--ink)"><span class="h" style="width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--ye);display:grid;place-items:center;font-weight:800;flex:none">3</span><span style="font-weight:600;font-size:12.5px">Stir well and let it rest for 3 minutes</span></div>
+ <div class="row" style="position:absolute;left:18px;right:22px;bottom:34px;gap:12px"><div class="btn" style="width:56px;background:var(--card)">${ic('pause',20,2.8)}</div><div class="btn" style="flex:1;background:var(--ink);color:var(--ye);box-shadow:4px 4px 0 #fff">DONE! MARK IT ✓</div></div>${gb()}</div>`;
+
+renderBoard({ num: '05', name: 'Haldi — Bold Turmeric', titleFont: "'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.03em", boardBg: '#F3E3BE', boardInk: '#1D1A14',
+  tagline: 'Bold, playful and youthful. Turmeric yellow with ink-black outlines, sticker-style cards with hard shadows, big chunky numbers and friendly emoji. Stands out from typical wellness apps.',
+  fonts: '<strong>Headings</strong> Bricolage Grotesque<br><strong>Body</strong> Inter<br><strong>Nav</strong> Outlined floating bar',
+  swatches: [['#F5B935','Turmeric'],['#1D1A14','Ink'],['#2E6B3F','Leaf'],['#E9694A','Chilli'],['#FFF7E8','Cream']],
+  screens: [{label:'Home dashboard',html:home},{label:'Herb library (add your own)',html:herbs},{label:'Choose plan',html:plans},{label:'Powder preparation timer',html:timer}] });
+</script></body></html>

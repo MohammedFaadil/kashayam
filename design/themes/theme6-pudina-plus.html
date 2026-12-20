@@ -1,0 +1,95 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Theme 6 Pudina Plus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+.s{--bg:#F4F7F3;--card:#FFFFFF;--gr:#2F7D5B;--gr2:#DDF0E4;--pe:#FFE7D6;--bu:#FFF3C7;--la:#E9E4FB;--ink:#17231D;--mu:#7A867F;--li:#E7ECE8;
+ position:absolute;inset:0;background:var(--bg);font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);font-size:13px}
+.row{display:flex;align-items:center}.btw{justify-content:space-between}
+.mu{color:var(--mu)}
+.top{padding:48px 20px 0}
+.icb{width:42px;height:42px;border-radius:14px;background:var(--card);display:grid;place-items:center;box-shadow:0 4px 14px -6px rgba(23,35,29,.15);position:relative}
+.card{background:var(--card);border-radius:24px;box-shadow:0 10px 30px -18px rgba(23,35,29,.25)}
+.bento{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:16px}
+.tile{border-radius:22px;padding:13px 14px}
+.sl{border-radius:22px;padding:9px;display:flex;align-items:center;gap:12px;margin:0 20px 10px}
+.ph{width:56px;height:56px;border-radius:16px;flex:none;border:2px solid rgba(255,255,255,.9)}
+.chk{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none}
+.nav{position:absolute;left:0;right:0;bottom:0;height:90px;padding:0 10px 24px;background:var(--card);display:flex;justify-content:space-around;align-items:center;border-radius:26px 26px 0 0;box-shadow:0 -8px 30px -12px rgba(23,35,29,.18);z-index:10}
+.nav>div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10.5px;color:var(--mu);font-weight:600;width:54px}
+.nav .on{color:var(--gr)}
+.nav .fab{width:58px;height:58px;border-radius:20px;background:var(--gr);color:#fff;display:grid;place-items:center;margin-top:-34px;box-shadow:0 12px 22px -8px rgba(47,125,91,.7)}
+.search{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:16px;height:48px;padding:0 6px 0 16px;color:var(--mu);margin-top:14px;box-shadow:0 6px 20px -12px rgba(23,35,29,.25)}
+.chips{display:flex;gap:8px;margin-top:12px}
+.chips span{padding:8px 14px;border-radius:14px;background:var(--card);font-weight:600;color:var(--mu);white-space:nowrap}
+.chips .a{background:var(--gr);color:#fff}
+.hero{height:176px;border-radius:24px;margin:14px 20px 12px;position:relative;overflow:hidden}
+.glass{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-radius:16px;padding:9px 12px}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 20px}
+.mini{height:150px;border-radius:20px;position:relative;overflow:hidden}
+.mini .glass{left:7px;right:7px;bottom:7px;border-radius:13px;padding:7px 10px}
+.lbl{position:absolute;top:10px;left:10px;font-size:10px;font-weight:700;background:rgba(255,255,255,.9);color:var(--gr);padding:4px 8px;border-radius:9px}
+.plan{background:var(--card);border-radius:22px;padding:14px;margin:0 20px 10px;display:flex;gap:12px;align-items:center;border:2px solid transparent;box-shadow:0 8px 22px -16px rgba(23,35,29,.3)}
+.plan.sel{border-color:var(--gr);background:#F3FAF6}
+.pi{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-weight:800;font-size:16px;flex:none;line-height:1;text-align:center}
+.pi small{display:block;font-size:9px;font-weight:600;margin-top:2px}
+.tick{width:24px;height:24px;border-radius:50%;border:2px solid var(--li);display:grid;place-items:center;flex:none}
+.plan.sel .tick{background:var(--gr);border-color:var(--gr);color:#fff}
+.btn{height:54px;border-radius:18px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:14.5px}
+.spec{flex:1;border-radius:18px;padding:10px 8px;text-align:center}
+.spec b{display:block;font-size:14px;margin-top:4px}
+.spec span{font-size:10.5px;color:var(--mu);font-weight:500}
+.stack{display:flex}.stack div{width:38px;height:38px;border-radius:50%;border:3px solid #fff;margin-left:-10px}.stack div:first-child{margin-left:0}
+</style></head><body>
+<script src="kit.js"></script>
+<script>
+const nav = a => `<div class="nav">${[['home','Home'],['calendar','Routine']].map(([i,l])=>`<div class="${i===a?'on':''}">${ic(i,22,i===a?2.2:1.8)}${l}</div>`).join('')}<div><div class="fab">${ic('scan',26,2)}</div></div>${[['leaf','Herbs'],['user','Profile']].map(([i,l])=>`<div class="${i===a?'on':''}">${ic(i,22,i===a?2.2:1.8)}${l}</div>`).join('')}</div>`;
+const slotBg = {m:'var(--pe)',a:'var(--bu)',e:'var(--la)'}, slotInk = {m:'#C8642B',a:'#A07A06',e:'#6A55C9'};
+const R=50, C=2*Math.PI*R;
+
+const home = `<div class="s">${sb('#17231D')}
+ <div class="top"><div class="row btw"><div class="row" style="gap:10px"><div style="width:42px;height:42px;border-radius:14px;background:var(--gr2);color:var(--gr);display:grid;place-items:center;font-weight:800;font-size:16px">P</div><div><div class="mu" style="font-weight:500;font-size:12px">Good afternoon</div><div style="font-size:18px;font-weight:800;letter-spacing:-.02em">Priya 👋</div></div></div><div class="icb">${ic('bell',20)}<span style="position:absolute;top:10px;right:11px;width:8px;height:8px;border-radius:50%;background:#F27B4B;border:2px solid #fff"></span></div></div>
+ <div class="bento"><div class="card tile" style="grid-row:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 10px">
+  <div style="position:relative;width:118px;height:118px"><svg width="118" height="118" style="transform:rotate(-90deg)"><circle cx="59" cy="59" r="${R}" stroke="#E3ECE6" stroke-width="11" fill="none"/><circle cx="59" cy="59" r="${R}" stroke="url(#hg)" stroke-width="11" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*.867}"/><defs><linearGradient id="hg"><stop offset="0" stop-color="#7ED3A6"/><stop offset="1" stop-color="#2F7D5B"/></linearGradient></defs></svg>
+  <div style="position:absolute;inset:0;display:grid;place-items:center;text-align:center"><div><div class="mu" style="font-size:10px;font-weight:700;letter-spacing:.1em">DAY</div><div style="font-size:34px;font-weight:800;line-height:1">05</div><div class="mu" style="font-size:11px">of 30</div></div></div></div>
+  <b style="margin-top:8px;font-size:12.5px">Monthly plan</b><span class="mu" style="font-size:11px">25 days left</span></div>
+  <div class="tile" style="background:var(--gr2)"><div style="font-size:11px;font-weight:700;color:var(--gr)">Servings</div><div style="font-size:24px;font-weight:800;margin-top:4px">12<span class="mu" style="font-size:14px;font-weight:600">/90</span></div></div>
+  <div class="tile" style="background:var(--pe)"><div style="font-size:11px;font-weight:700;color:#C8642B">${ic('flame',12,2.4,'style="vertical-align:-2px"')} Streak</div><div style="font-size:24px;font-weight:800;margin-top:4px">4 <span class="mu" style="font-size:13px;font-weight:600">days</span></div></div></div></div>
+ <div class="row btw" style="padding:18px 20px 10px"><b style="font-size:16px">Today’s cups</b><span class="mu" style="font-weight:600;font-size:12px">1 of 3 done</span></div>
+ ${SLOTS.map(s=>`<div class="sl" style="background:${slotBg[s.key]}"><div class="ph cover" style="background-image:url(${img(s.herb)})"></div><div style="flex:1;min-width:0"><div style="font-size:11px;font-weight:700;color:${slotInk[s.key]}">${ic(s.icon,12,2.4,'style="vertical-align:-2px"')} ${s.label} · ${s.time}</div><div style="font-weight:700;font-size:14px;margin-top:2px">${s.blend}</div><div class="mu" style="font-size:11px;margin-top:1px">${s.meal}</div></div>
+  ${s.status==='done'?`<div class="chk" style="background:var(--gr);color:#fff;margin-right:4px">${ic('check',17,3)}</div>`:s.status==='due'?`<div style="background:var(--ink);color:#fff;border-radius:12px;padding:9px 12px;font-weight:700;font-size:11.5px;margin-right:4px">Brew now</div>`:`<div class="chk" style="border:2px dashed rgba(106,85,201,.4);margin-right:4px"></div>`}</div>`).join('')}
+ ${nav('home')}${gb()}</div>`;
+
+const herbs = `<div class="s">${sb('#17231D')}
+ <div class="top"><div class="row btw"><div><div class="mu" style="font-size:12px;font-weight:600">24 herbs · 4 categories</div><div style="font-size:24px;font-weight:800;letter-spacing:-.02em;margin-top:2px">Herb library</div></div><div class="icb" style="background:var(--gr);color:#fff">${ic('plus',22,2.4)}</div></div>
+ <div class="search">${ic('search',19)}<span style="flex:1">Search herbs</span><div style="width:36px;height:36px;border-radius:12px;background:var(--gr2);color:var(--gr);display:grid;place-items:center">${ic('filter',17,2.2)}</div></div>
+ <div class="chips"><span class="a">All</span><span>Leaves</span><span>Seeds</span><span>Roots</span><span>Barks</span></div></div>
+ <div class="hero cover" style="background-image:url(${img('peepal')})"><span class="lbl">FEATURED · LEAF</span><div class="glass row btw"><div><b style="font-size:16px">Peepal</b> <span class="mu" style="font-size:12px">Sacred fig</span><div style="font-size:11px;font-style:italic;color:var(--mu)">Ficus religiosa</div></div><span style="background:var(--gr2);color:var(--gr);font-weight:700;font-size:11px;padding:6px 10px;border-radius:10px">Leaf powder</span></div></div>
+ <div class="mg">${['tulsi','betel','methi','turmeric'].map(id=>HERBS.find(h=>h.id===id)).map(h=>`<div class="mini cover" style="background-image:url(${img(h.id)})"><div class="glass"><b style="font-size:13.5px">${h.name}</b><div class="mu" style="font-size:10.5px">${h.local} · ${h.type}</div></div></div>`).join('')}</div>
+ ${nav('leaf')}${gb()}</div>`;
+
+const piBg = ['#FFE7D6','#DDF0E4','#FFF3C7','#E9E4FB'], piInk=['#C8642B','#2F7D5B','#A07A06','#6A55C9'];
+const plans = `<div class="s">${sb('#17231D')}
+ <div class="top"><div class="row btw"><div class="icb">${ic('back',20)}</div><b style="font-size:17px">Choose a plan</b><div class="icb">${ic('more',20)}</div></div>
+ <div class="row" style="gap:6px;margin-top:16px">${['Plan','Address','Payment'].map((t,i)=>`<div style="flex:1"><div style="height:5px;border-radius:5px;background:${i===0?'var(--gr)':'#DCE5DF'}"></div><div style="font-size:10.5px;font-weight:600;margin-top:6px;color:${i===0?'var(--gr)':'var(--mu)'}">${t}</div></div>`).join('')}</div>
+ <div class="card row" style="margin-top:14px;padding:12px 14px;gap:12px"><div class="stack">${['tulsi','methi','turmeric','peepal'].map(i=>`<div class="cover" style="background-image:url(${img(i)})"></div>`).join('')}</div><div style="flex:1"><b style="font-size:12.5px">Wellness Kashayam box</b><div class="mu" style="font-size:11px">Tulsi, Methi, Haldi, Peepal + 2</div></div></div></div>
+ <div style="height:12px"></div>
+ ${PLANS.map((p,i)=>`<div class="plan ${p.pop?'sel':''}"><div class="pi" style="background:${piBg[i]};color:${piInk[i]}">${p.days}<small>days</small></div><div style="flex:1"><div class="row" style="gap:6px"><b style="font-size:15px">${p.name}</b>${p.pop?'<span style="font-size:9.5px;font-weight:800;color:#fff;background:#F27B4B;padding:3px 7px;border-radius:7px">BEST VALUE</span>':''}</div><div class="mu" style="font-size:11.5px;margin-top:2px">${p.sachets} sachets · ${p.per}</div></div><div style="text-align:right;margin-right:4px"><b style="font-size:16px">${p.price}</b>${i>1?`<div style="font-size:10.5px;color:var(--gr);font-weight:700">${p.note}</div>`:''}</div><div class="tick">${p.pop?ic('check',13,3.2):''}</div></div>`).join('')}
+ <div style="position:absolute;left:20px;right:20px;bottom:34px" class="row"><div style="flex:1"><div class="mu" style="font-size:11px;font-weight:600">Total · incl. GST</div><b style="font-size:20px">₹1,500</b></div><div class="btn" style="background:var(--gr);color:#fff;padding:0 26px">Continue ${ic('chevR',18,2.4)}</div></div>${gb()}</div>`;
+
+const ticks = Array.from({length:60},(_,i)=>{const a=i*6*Math.PI/180, r1=i%5?110:105, r2=117; return `<line x1="${122+r1*Math.sin(a)}" y1="${122-r1*Math.cos(a)}" x2="${122+r2*Math.sin(a)}" y2="${122-r2*Math.cos(a)}" stroke="${i<33?'#2F7D5B':'#D5E0D9'}" stroke-width="${i%5?1.6:2.6}" stroke-linecap="round"/>`}).join('');
+const timer = `<div class="s">${sb('#17231D')}
+ <div class="top"><div class="row btw"><div class="icb">${ic('back',20)}</div><b style="font-size:17px">Prepare your cup</b><div class="icb">${ic('more',20)}</div></div></div>
+ <div class="card row" style="margin:16px 20px 0;padding:10px;gap:12px"><div class="cover" style="width:52px;height:52px;border-radius:16px;background-image:url(${img('methi')})"></div><div style="flex:1"><div style="font-size:11px;font-weight:700;color:#A07A06">AFTERNOON · DAY 5</div><b style="font-size:15px">Methi seed powder</b></div><span style="background:var(--bu);color:#A07A06;font-weight:700;font-size:11px;padding:6px 10px;border-radius:10px">1 sachet</span></div>
+ <div style="position:relative;width:244px;height:244px;margin:18px auto 0"><svg width="244" height="244">${ticks}</svg>
+  <div style="position:absolute;inset:34px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center;box-shadow:0 14px 34px -16px rgba(23,35,29,.35)"><div><div class="mu" style="font-size:11px;font-weight:700;letter-spacing:.08em">STEEPING</div><div style="font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1.1">01:21</div><div class="mu" style="font-size:11.5px;font-weight:500">of 3:00 min</div></div></div></div>
+ <div class="row" style="gap:8px;margin:18px 20px 0">${[['droplet','Water','150 ml','#E3F1FB','#2A7BB8'],['thermo','Temp','80–90°C','var(--pe)','#C8642B'],['timer','Rest','3 min','var(--gr2)','var(--gr)']].map(([i,a,b,bg,c])=>`<div class="spec" style="background:${bg}"><span style="color:${c}">${ic(i,18,2)}</span><b>${b}</b><span>${a}</span></div>`).join('')}</div>
+ <div class="card" style="margin:12px 20px 0;padding:12px 14px"><div class="row" style="gap:10px"><div class="chk" style="background:var(--gr2);color:var(--gr);width:28px;height:28px;font-weight:800">3</div><div style="flex:1;font-size:12.5px;font-weight:600">Stir well and let it rest for 3 minutes</div><span class="mu" style="font-size:11px">3/4</span></div></div>
+ <div class="row" style="position:absolute;left:20px;right:20px;bottom:34px;gap:10px"><div class="btn" style="width:54px;background:var(--card);box-shadow:0 6px 18px -10px rgba(23,35,29,.3)">${ic('reset',20,2)}</div><div class="btn" style="width:54px;background:var(--ink);color:#fff">${ic('pause',20,2.6)}</div><div class="btn" style="flex:1;background:var(--gr);color:#fff">${ic('check',18,2.6)} Mark as done</div></div>${gb()}</div>`;
+
+renderBoard({ num: '06', series: 'Round 2 · Theme 6 · mix of Themes 3 + 4', name: 'Pudina Plus', titleFont: "'Plus Jakarta Sans',sans-serif;font-weight:800;letter-spacing:-.02em", boardBg: '#E3ECE5', boardInk: '#17231D',
+  tagline: 'Theme 3’s colours and centre scan button, plus Theme 4’s layouts in light mode: dashboard tiles, a featured herb photo and large photo cards with frosted white labels so the leaves stay bright.',
+  fonts: '<strong>Headings &amp; body</strong> Plus Jakarta Sans<br><strong>Photos</strong> Large, frosted labels<br><strong>Nav</strong> Bar with centre scan button',
+  swatches: [['#2F7D5B','Mint green'],['#DDF0E4','Mint tint'],['#FFE7D6','Morning'],['#FFF3C7','Afternoon'],['#E9E4FB','Evening']],
+  screens: [{label:'Home dashboard',html:home},{label:'Herb library (add your own)',html:herbs},{label:'Choose plan',html:plans},{label:'Powder preparation timer',html:timer}] });
+</script></body></html>
